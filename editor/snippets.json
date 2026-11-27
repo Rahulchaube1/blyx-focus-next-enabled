@@ -1,0 +1,12 @@
+{
+  "focus_next_enabled": {
+    "prefix": "focus_next_enabled",
+    "body": "focus_next_enabled(${1:enabled}, ${2:current})",
+    "description": "Focus Next Enabled \u00b7 Return the next enabled control index in a circular tab order. Return minus one when every control is disabled or the starting index is invalid."
+  },
+  "Import focus_next_enabled": {
+    "prefix": "use_focus_next_enabled",
+    "body": "use vendor::focus_next_enabled::focus_next_enabled;",
+    "description": "Import the installed Focus Next Enabled module"
+  }
+}
