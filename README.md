@@ -6,6 +6,9 @@ Return the next enabled control index in a circular tab order. Return minus one 
 
 Testing, documents and accessible interfaces · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-focus-next-enabled](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-focus-next-enabled.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-focus-next-enabled)
+
 ## Function
 
 ```blyx
